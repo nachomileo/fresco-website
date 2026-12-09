@@ -77,7 +77,7 @@ const eventDates: Record<string, { startDate: string; endDate: string }> = {
   "experimentacion-pictorica-sobre-ceramica": { startDate: "2026-10-31T10:00:00+01:00", endDate: "2026-11-01T14:00:00+01:00" },
   "micelio-y-textil": { startDate: "2026-11-21T10:00:00+01:00", endDate: "2026-12-12T14:00:00+01:00" },
   "arcillas-silvestres-y-paisaje-urbano": { startDate: "2026-11-27T16:00:00+01:00", endDate: "2026-11-29T14:00:00+01:00" },
-  "criaturas-elementales": { startDate: "2026-12-11T18:00:00+01:00", endDate: "2026-12-11T21:00:00+01:00" },
+  "criaturas-elementales": { startDate: "2027-03-20T10:00:00+01:00", endDate: "2027-03-20T14:00:00+01:00" },
   "sirviendo-un-plato-bodegon": { startDate: "2027-01-30T10:00:00+01:00", endDate: "2027-01-31T14:00:00+01:00" },
 };
 
