@@ -25,6 +25,10 @@ const tutorLinks: Record<string, { web?: string; instagram?: string }> = {
 };
 
 const sophieWorksBase = "/images/program/paginas/bodegones en ceramica/obra-sophie-aguilera";
+const sophieChascoWorks = [
+  { src: "/images/program/derivas materiales/paginas/sirviendo-chasco/Sophie-Aguilera2.jpg", portrait: true },
+  { src: "/images/program/derivas materiales/paginas/sirviendo-chasco/Sophie-Aguilera3.jpg", portrait: true },
+];
 const sophieWorks = [
   { image: "naranjas-y-limones.webp", title: "Naranjas y limones", portrait: true },
   { image: "mientras-dure.webp", title: "Mientras dure", portrait: true },
@@ -231,7 +235,7 @@ export function WorkshopDetail({ workshop }: { workshop: WorkshopEntry }) {
 
         {workshop.slug === "sirviendo-un-plato-bodegon" && <section className="artist-work-section">
           <header className="artist-work-heading-single"><p className="eyebrow">Obra de la artista</p></header>
-          <div>{sophieWorks.map((work) => <figure className={work.portrait ? "artist-work-portrait" : "artist-work-wide"} key={work.image}><Image src={`${sophieWorksBase}/${work.image}`} alt={`${work.title}, obra de Sophie Aguilera`} fill sizes="(max-width: 760px) 100vw, 50vw" /><figcaption>{work.title} · Sophie Aguilera</figcaption></figure>)}</div>
+          <div>{sophieChascoWorks.map(({ src, portrait }) => <figure className={portrait ? "artist-work-portrait" : "artist-work-wide"} key={src}><Image src={src} alt="Obra de Sophie Aguilera" fill sizes="(max-width: 760px) 100vw, 50vw" /></figure>)}{sophieWorks.map((work) => <figure className={work.portrait ? "artist-work-portrait" : "artist-work-wide"} key={work.image}><Image src={`${sophieWorksBase}/${work.image}`} alt={`${work.title}, obra de Sophie Aguilera`} fill sizes="(max-width: 760px) 100vw, 50vw" /><figcaption>{work.title} · Sophie Aguilera</figcaption></figure>)}</div>
         </section>}
 
         <nav className="workshop-back"><Link href="/talleres">← Volver a Derivas materiales</Link><Link href="mailto:info@fresco.art">Consultar inscripción ↗</Link></nav>
