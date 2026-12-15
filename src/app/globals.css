@@ -409,6 +409,8 @@ button, input { font: inherit; }
 .workshop-title-stack > span { display: block; margin-top: 16px; color: var(--bone); font-family: var(--font-mono); font-size: clamp(11px, .9vw, 14px); line-height: 1.45; letter-spacing: .1em; text-transform: uppercase; }
 .workshop-page-criaturas-elementales .workshop-title-stack > span { margin-top: 30px; margin-bottom: 18px; }
 .workshop-hero-action { padding-top: 22px; display: grid; grid-template-columns: 1fr auto; align-items: end; gap: 24px; border-top: 1px solid var(--line); }
+.workshop-gift-copy { display: grid; gap: 12px; }
+.workshop-gift-copy > p { margin: 0; }
 .workshop-hero-action dl { margin: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
 .workshop-hero-action dl > div { display: grid; gap: 6px; }
 .workshop-hero-action dt { color: var(--muted); font-family: var(--font-mono); font-size: 8px; letter-spacing: .12em; text-transform: uppercase; }

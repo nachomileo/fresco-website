@@ -168,6 +168,10 @@ export function WorkshopDetail({ workshop }: { workshop: WorkshopEntry }) {
               <dl><div><dt>Fecha</dt><dd>{workshop.date}</dd></div><div><dt>Lugar</dt><dd>Carabanchel, Madrid</dd></div><div><dt>Duración</dt><dd>{workshop.duration}</dd></div><div><dt>Precio</dt><dd>{workshop.slug === "micelio-y-textil" ? <span className="workshop-price-choices"><span><strong>85 €</strong> Taller + forrajeo</span><span><strong>75 €</strong> Taller sin forrajeo</span></span> : workshop.price}</dd></div></dl>
               {workshop.slug === "micelio-y-textil" ? <a href="#modalidades">Me apunto <span aria-hidden="true">↓</span></a> : enrollmentUrl ? <a href={enrollmentUrl} target="_blank" rel="noreferrer">Me apunto <span aria-hidden="true">↗</span></a> : <Link href="mailto:info@fresco.art">Me apunto <span aria-hidden="true">↗</span></Link>}
             </div>
+            {workshop.slug === "sirviendo-un-plato-bodegon" && <div className="workshop-hero-action">
+              <div className="workshop-gift-copy"><p className="eyebrow">Tarjeta regalo disponible</p><p>¿Quieres regalar este taller por Navidad? Escríbenos y te enviamos la tarjeta.</p></div>
+              <a href="mailto:info@fresco.art?subject=Tarjeta%20regalo%20%E2%80%94%20Sirviendo%20simulaciones">Solicitar tarjeta regalo <span aria-hidden="true">↗</span></a>
+            </div>}
           </div>
         </header>
 
