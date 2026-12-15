@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { SeminarGift } from "./seminar-gift";
 import Link from "next/link";
 import { FrescaFixedMark } from "./fresca-fixed-mark";
 
@@ -76,6 +77,7 @@ export function EnObraDetail() {
               <dl><div><dt>Fecha</dt><dd>3 de febrero—finales de mayo de 2027</dd></div><div><dt>Lugar</dt><dd>Carabanchel, Madrid</dd></div><div><dt>Duración</dt><dd>16 encuentros · 48 horas</dd></div><div><dt>Precio</dt><dd>690 €</dd></div></dl>
               <a href={enrollmentUrl} target="_blank" rel="noreferrer" aria-label="Reservar plaza en En obra mediante Stripe (abre en una pestaña nueva)">Reserva plaza <span aria-hidden="true">↗</span></a>
             </div>
+            <SeminarGift title="En obra" />
           </div>
         </header>
 

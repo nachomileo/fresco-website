@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { SeminarGift } from "./seminar-gift";
 import Link from "next/link";
 import { FrescaFixedMark } from "./fresca-fixed-mark";
 
@@ -72,6 +73,7 @@ export function AutoedicionDetail() {
               <dl><div><dt>Fecha</dt><dd>Intensivo: 20 y 21 de febrero de 2027 · Seguimientos hasta mayo</dd></div><div><dt>Lugar</dt><dd>Carabanchel, Madrid</dd></div><div><dt>Duración</dt><dd>23 horas lectivas + open studio</dd></div><div><dt>Precio</dt><dd>420 €</dd></div></dl>
               <a href={enrollmentUrl} target="_blank" rel="noreferrer">Reservar plaza <span aria-hidden="true">↗</span></a>
             </div>
+            <SeminarGift title="Autoedición" />
           </div>
         </header>
 

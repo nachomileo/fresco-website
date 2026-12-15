@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { SeminarGift } from "./seminar-gift";
 import Link from "next/link";
 import { FrescaFixedMark } from "./fresca-fixed-mark";
 
@@ -65,6 +66,7 @@ export function AguafuerteDetail() {
               <dl><div><dt>Fecha</dt><dd>13, 14, 20, 21 y 27 de febrero de 2027</dd></div><div><dt>Lugar</dt><dd>Colonia de la Prensa, Carabanchel</dd></div><div><dt>Duración</dt><dd>32 horas + open studio</dd></div><div><dt>Precio</dt><dd>460 €</dd></div></dl>
               <a href={enrollmentUrl} target="_blank" rel="noreferrer">Reservar plaza <span aria-hidden="true">↗</span></a>
             </div>
+            <SeminarGift title="Exploraciones al aguafuerte" />
           </div>
         </header>
 
