@@ -43,7 +43,7 @@ const artistWorks = [
   "obra-10.jpg",
 ];
 
-const enrollmentUrl = "https://book.stripe.com/cNi3cv8TT2g6cpabom7wA0U";
+const enrollmentUrl = "https://buy.stripe.com/6oU00jfih3kagFq7867wA0V";
 
 const steps = [
   { title: "Taller intensivo", text: "Un fin de semana de 14 horas para abrir referencias y posibilidades editoriales, activar el proyecto mediante ejercicios narrativos y de exploración formal y plantear una primera maqueta." },
