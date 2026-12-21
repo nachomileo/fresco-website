@@ -87,7 +87,7 @@ export function LaichaDetail() {
 
         <aside className="sonic-program-note" aria-labelledby="derivas-sonoras-heading">
           <div className="sonic-program-note-heading"><p className="eyebrow">El programa</p><h2 id="derivas-sonoras-heading">Derivas sonoras</h2></div>
-          <div className="sonic-program-note-copy"><p><em>Derivas sonoras</em> es un espacio de investigación y experimentación musical coproducido por Nina Polverino y Fresca. La Nave. A través de talleres y conciertos experimentales, el programa propone explorar la materia sonora en sus distintas etapas: composición, ensayo y puesta en escena.</p><Link href="/musica">Conocer el programa <span aria-hidden="true">↗</span></Link></div>
+          <div className="sonic-program-note-copy"><p><em>Derivas sonoras</em> es un espacio de investigación y experimentación musical coproducido por Nina Polverino y Fresca. La Nave. A través de laboratorios, el programa propone explorar la materia sonora en sus distintas etapas: composición, ensayo y puesta en escena.</p><Link href="/musica">Conocer el programa <span aria-hidden="true">↗</span></Link></div>
         </aside>
 
         <nav className="workshop-back"><Link href="/musica">← Volver a Derivas sonoras</Link><Link href="mailto:info@fresco.art?subject=Laboratorio%20de%20creaci%C3%B3n%20de%20canciones%20con%20laicHa">Consultar inscripción ↗</Link></nav>
