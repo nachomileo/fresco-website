@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { FrescaFixedMark } from "./fresca-fixed-mark";
+import { LegalLinks } from "./legal-links";
 
 const base = "/images/program/derivas-sonoras/laboratorio-laicha";
 
@@ -92,7 +93,7 @@ export function LaichaDetail() {
         <nav className="workshop-back"><Link href="/musica">← Volver a Derivas sonoras</Link><Link href="mailto:info@fresco.art?subject=Laboratorio%20de%20creaci%C3%B3n%20de%20canciones%20con%20laicHa">Consultar inscripción ↗</Link></nav>
       </article>
 
-      <footer className="site-footer"><Link className="brand" href="/"><Image src="/branding/fresco-wordmark-black.png" alt="fresco." fill sizes="96px" /></Link><div><a href="https://www.instagram.com/fresca.lanave/" target="_blank" rel="noreferrer">Fresca. La Nave ↗</a><a href="https://www.instagram.com/fresco.arte/" target="_blank" rel="noreferrer">fresco. arte ↗</a><a href="mailto:info@fresco.art">info@fresco.art</a><Link href="/politica-de-cookies">Cookies</Link><span>© 2026</span></div></footer>
+      <footer className="site-footer"><LegalLinks /><Link className="brand" href="/"><Image src="/branding/fresco-wordmark-black.png" alt="fresco." fill sizes="96px" /></Link><div><a href="https://www.instagram.com/fresca.lanave/" target="_blank" rel="noreferrer">Fresca. La Nave ↗</a><a href="https://www.instagram.com/fresco.arte/" target="_blank" rel="noreferrer">fresco. arte ↗</a><a href="mailto:info@fresco.art">info@fresco.art</a><span>© 2026</span></div></footer>
       <FrescaFixedMark />
     </main>
   );

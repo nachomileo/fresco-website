@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import { legalDocuments } from "../legal-links";
 
 const description = "Programa 2026–2027 de Fresca. La Nave: talleres, seminarios, música, openings, newsletter e inscripciones.";
 
@@ -98,7 +99,7 @@ export default function LinksPage() {
             <a href="https://www.instagram.com/fresca.lanave/" target="_blank" rel="noreferrer" aria-label="@fresca.lanave en Instagram, abre en una pestaña nueva">@fresca.lanave <span aria-hidden="true">↗</span></a>
             <a href="https://www.instagram.com/fresco.arte/" target="_blank" rel="noreferrer" aria-label="@fresco.arte en Instagram, abre en una pestaña nueva">@fresco.arte <span aria-hidden="true">↗</span></a>
             <a href="mailto:info@fresco.art">info@fresco.art</a>
-            <Link href="/politica-de-cookies">Cookies</Link>
+            {legalDocuments.map(({ href, label }) => <a href={href} target="_blank" rel="noreferrer" key={href}>{label}</a>)}
           </nav>
           <span>© 2026</span>
         </footer>

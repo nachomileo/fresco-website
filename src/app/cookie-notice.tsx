@@ -1,6 +1,5 @@
 "use client";
 
-import Link from "next/link";
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { usePathname } from "next/navigation";
 
@@ -115,7 +114,7 @@ export function CookieNotice() {
         {storageError && <p role="alert">No pudimos guardar tu elección. Comprueba que el navegador permita el almacenamiento de este sitio.</p>}
       </div>
       <div className="cookie-notice-actions">
-        <Link href="/politica-de-cookies">Más información</Link>
+        <a href="/politica-de-cookies" target="_blank" rel="noreferrer">Más información</a>
         <button type="button" onClick={() => saveChoice("rejected")}>Rechazar</button>
         <button type="button" onClick={() => saveChoice("accepted")}>Aceptar</button>
       </div>

@@ -5,6 +5,8 @@ import { notFound } from "next/navigation";
 import { getProgramGroup, programGroups } from "../program-data";
 import { ScrollEffects } from "../scroll-effects";
 import { FrescaFixedMark } from "../fresca-fixed-mark";
+import { LegalLinks } from "../legal-links";
+import { ProgramTerms } from "../program-terms";
 
 type Props = { params: Promise<{ program: string }> };
 
@@ -80,13 +82,14 @@ export default async function ProgramPage({ params }: Props) {
             </article>
           ))}
         </div>
+        <ProgramTerms />
       </section>
 
       <nav className="program-switcher" aria-label="Otros programas">
         {programGroups.filter(({ slug }) => slug !== group.slug).map((item) => <Link href={`/${item.slug}`} key={item.slug}><span>{item.number}</span>{item.title}<span aria-hidden="true">↗</span></Link>)}
       </nav>
 
-      <footer className="site-footer"><Link className="brand" href="/"><Image src="/branding/fresco-wordmark-black.png" alt="fresco." fill sizes="96px" /></Link><div><a href="https://www.instagram.com/fresca.lanave/" target="_blank" rel="noreferrer">Fresca. La Nave ↗</a><a href="https://www.instagram.com/fresco.arte/" target="_blank" rel="noreferrer">fresco. arte ↗</a><a href="mailto:info@fresco.art">info@fresco.art</a><Link href="/politica-de-cookies">Cookies</Link><span>© 2026</span></div></footer>
+      <footer className="site-footer"><LegalLinks /><Link className="brand" href="/"><Image src="/branding/fresco-wordmark-black.png" alt="fresco." fill sizes="96px" /></Link><div><a href="https://www.instagram.com/fresca.lanave/" target="_blank" rel="noreferrer">Fresca. La Nave ↗</a><a href="https://www.instagram.com/fresco.arte/" target="_blank" rel="noreferrer">fresco. arte ↗</a><a href="mailto:info@fresco.art">info@fresco.art</a><span>© 2026</span></div></footer>
       <FrescaFixedMark />
     </main>
   );

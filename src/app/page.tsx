@@ -3,7 +3,9 @@ import Link from "next/link";
 import { featuredArchiveLinks } from "./archive-index-data";
 import { programGroups } from "./program-data";
 import { ProgramSlider } from "./program-slider";
+import { ProgramTerms } from "./program-terms";
 import { ScrollEffects } from "./scroll-effects";
+import { LegalLinks } from "./legal-links";
 
 const heroImages = [
   { src: "/images/home/Taller arcillas_paisaje urbano_lab4.jpeg", alt: "Exploración de arcillas y materiales del paisaje urbano" },
@@ -70,6 +72,7 @@ export default function Home() {
           <p>Cuatro líneas para investigar, producir, aprender y encontrarse. Carabanchel, Madrid.</p>
         </div>
         <ProgramSlider groups={programGroups} />
+        <ProgramTerms />
       </section>
 
       <section className="section studio-section" id="la-nave">
@@ -139,6 +142,7 @@ export default function Home() {
           method="post"
           target="_blank"
         >
+          <p className="signup-invite">Te invitamos a investigar, producir, aprender y crear comunidad.</p>
           <label htmlFor="email">Correo electrónico</label>
           <div>
             <input id="email" name="EMAIL" type="email" autoComplete="email" placeholder="tu@email.com" required />
@@ -147,13 +151,17 @@ export default function Home() {
           <div className="signup-form-honeypot" aria-hidden="true">
             <input type="text" name="b_e9d310075dc515b605aaa6985_59664f4974" tabIndex={-1} defaultValue="" />
           </div>
-          <p>Te invitamos a investigar, producir, aprender y crear comunidad.</p>
+          <label className="signup-consent">
+            <input type="checkbox" required />
+            <span>He leído la <a href="/politica-de-privacidad" target="_blank" rel="noreferrer">Política de privacidad</a> y acepto recibir la newsletter de fresco. por email.</span>
+          </label>
+          <p className="signup-legal">Responsable: Fresca, Pintura y Barro, S.L.L. · Finalidad: enviarte la newsletter · Base: tu consentimiento · Destinatario: Mailchimp (EE. UU.) · Derechos: <a href="mailto:info@fresco.art">info@fresco.art</a>. Puedes darte de baja desde cualquier email.</p>
         </form>
       </section>
 
-      <footer className="site-footer">
+      <footer className="site-footer"><LegalLinks />
         <a className="brand" href="#inicio" aria-label="Fresco, volver al inicio"><Image src="/branding/fresco-wordmark-black.png" alt="fresco." fill sizes="96px" /></a>
-        <div><a href="https://www.instagram.com/fresca.lanave/" target="_blank" rel="noreferrer">Fresca. La Nave ↗</a><a href="https://www.instagram.com/fresco.arte/" target="_blank" rel="noreferrer">fresco. arte ↗</a><a href="mailto:info@fresco.art">info@fresco.art</a><Link href="/politica-de-cookies">Cookies</Link><span>© 2026</span></div>
+        <div><a href="https://www.instagram.com/fresca.lanave/" target="_blank" rel="noreferrer">Fresca. La Nave ↗</a><a href="https://www.instagram.com/fresco.arte/" target="_blank" rel="noreferrer">fresco. arte ↗</a><a href="mailto:info@fresco.art">info@fresco.art</a><span>© 2026</span></div>
       </footer>
       <a className="nave-fixed-mark" href="#la-nave" aria-label="Ir a Fresca. La Nave">
         <Image src="/branding/fresca-la-nave.png" alt="" fill sizes="48px" />
